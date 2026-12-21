@@ -1,2 +1,2 @@
 # README
-Archives of my very old Open Source projects
+Archives of my old Open Source projects and new activities.
