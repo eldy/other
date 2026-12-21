@@ -1,0 +1,20 @@
+{
+    "child": {
+        "directory": "/home/ldestailleur/git/other",
+        "overrideCommand": "bash -ic 'vibes; exec bash'",
+        "height": 992,
+        "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+        "readOnly": false,
+        "synchronizedInput": false,
+        "type": "Terminal",
+        "uuid": "75dcde54-89e2-4690-a706-49504baf03e8",
+        "width": 1920
+    },
+    "height": 992,
+    "name": "Vibe Other",
+    "synchronizedInput": false,
+    "type": "Session",
+    "uuid": "ae3717b6-b3f1-42e2-ad89-36977110989a",
+    "version": "1.0",
+    "width": 1920
+}
