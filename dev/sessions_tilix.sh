@@ -4,11 +4,11 @@
 #
 # Usage: sessions_tilix.sh [session1.json [session2.json ...]]
 #        sessions_tilix.sh --help
-#        Without argument, the default sessions are opened, in 4 tabs:
-#        sessions_tilix.json (claudes --rc on 9 repositories),
-#        sessions_tilix_vibes1.json (tab "Vibe Dolicloud") and sessions_tilix_vibes2.json
-#        (tab "Vibe Dolibarr"), vibes on 4 repositories each, and
-#        sessions_tilix_vibes3.json (tab "Vibe Other", vibes on 1 repository).
+#        Without argument, the default sessions are opened, in 4 tabs, in this order:
+#        sessions_tilix_vibes2.json (tab "Vibe Dolibarr"),
+#        sessions_tilix_vibes1.json (tab "Vibe Dolicloud"), vibes on 4 repositories each,
+#        sessions_tilix_vibes3.json (tab "Vibe Other", vibes on 1 repository), and
+#        sessions_tilix.json (tab "Remote Control", claudes --rc on 9 repositories).
 #        Default session files are looked up in the script directory.
 #        Each session file is opened as a new tab (session) of the same Tilix window:
 #        the window this script is run from when it is run from a Tilix terminal,
@@ -25,11 +25,11 @@ Launch Tilix with all the terminals (panes) defined in Tilix session files.
 Usage: $(basename "$0") [session1.json [session2.json ...]]
        $(basename "$0") --help
 
-Without argument, the default sessions are opened, each one in its own tab:
-  sessions_tilix.json         claudes --rc on 9 repositories
-  sessions_tilix_vibes1.json  tab "Vibe Dolicloud": vibes on 4 of them
-  sessions_tilix_vibes2.json  tab "Vibe Dolibarr": vibes on the 4 others
+Without argument, the default sessions are opened, each one in its own tab, in this order:
+  sessions_tilix_vibes2.json  tab "Vibe Dolibarr": vibes on 4 repositories
+  sessions_tilix_vibes1.json  tab "Vibe Dolicloud": vibes on the 4 others
   sessions_tilix_vibes3.json  tab "Vibe Other": vibes on the repository other
+  sessions_tilix.json         tab "Remote Control": claudes --rc on 9 repositories
 Default session files are looked up in the script directory.
 Each session file is opened as a new tab (session) of the same Tilix window: the window
 this script is run from when it is run from a Tilix terminal, a new maximized window otherwise.
@@ -64,7 +64,7 @@ fi
 SESSIONS=("$@")
 if [ ${#SESSIONS[@]} -eq 0 ]; then
 	SCRIPT_DIR=$(dirname "$(realpath "$0")")
-	SESSIONS=("$SCRIPT_DIR/sessions_tilix.json" "$SCRIPT_DIR/sessions_tilix_vibes1.json" "$SCRIPT_DIR/sessions_tilix_vibes2.json" "$SCRIPT_DIR/sessions_tilix_vibes3.json")
+	SESSIONS=("$SCRIPT_DIR/sessions_tilix_vibes2.json" "$SCRIPT_DIR/sessions_tilix_vibes1.json" "$SCRIPT_DIR/sessions_tilix_vibes3.json" "$SCRIPT_DIR/sessions_tilix.json")
 fi
 
 if ! command -v tilix >/dev/null 2>&1; then

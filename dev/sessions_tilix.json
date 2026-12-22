@@ -147,7 +147,7 @@
         "type": "Paned"
     },
     "height": 992,
-    "name": "${title}",
+    "name": "Remote Control",
     "synchronizedInput": false,
     "type": "Session",
     "uuid": "b302f2ee-3ad4-4474-82fb-e889413ae4a1",
